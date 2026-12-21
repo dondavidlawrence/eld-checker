@@ -1,0 +1,18 @@
+[project]
+name = "eld-checker"
+version = "0.1.0"
+description = "Check an ELD against FMCSA's registered and revoked device lists"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Donald Lawrence" }]
+dependencies = []
+
+[project.scripts]
+eld-checker = "eld_checker.__main__:main"
+
+[tool.setuptools]
+packages = ["eld_checker", "eld_checker.data"]
+
+[tool.setuptools.package-data]
+"eld_checker.data" = ["*.json"]

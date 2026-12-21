@@ -1,0 +1,811 @@
+{
+ "about": "FMCSA revocation notices with a replacement deadline, transcribed from FMCSA's ELD News and Events page (https://eld.fmcsa.dot.gov/support/newsandevents), read 2026-12-21. A deadline applies only to the devices listed in that notice.",
+ "notices": [
+  {
+   "id": "2026-12-15",
+   "date": "2026-12-15",
+   "title": "REVOKED ELD: FMCSA Removed 10 ELDs from Registered ELDs List",
+   "replace_before": "2027-02-14",
+   "source": "https://eld.fmcsa.dot.gov/support/newsandevents",
+   "source_email": "https://eld.fmcsa.dot.gov/File/OpenKey/FMCSA_REVOKED_ELDs_10s_GovDel",
+   "devices": [
+    {
+     "name": "INFINITY ELD",
+     "model": "IRS",
+     "eld_id": "IRS198",
+     "provider": "SIMPLY PASSION, LLC"
+    },
+    {
+     "name": "Counting Trucks ELD",
+     "model": "1.0",
+     "eld_id": "CTELD1",
+     "provider": "Counting Trucks"
+    },
+    {
+     "name": "Zippy ELD PT30 for Android",
+     "model": "ZPT30A",
+     "eld_id": "3EFF2B",
+     "provider": "Zippy ELD"
+    },
+    {
+     "name": "ABC ELD",
+     "model": "ABCD",
+     "eld_id": "ABC281",
+     "provider": "ABC ELD LLC"
+    },
+    {
+     "name": "ELD88 LLC",
+     "model": "PT-30",
+     "eld_id": "ELD880",
+     "provider": "ELD 88 LLC"
+    },
+    {
+     "name": "SECURE PATH ELD",
+     "model": "SECURE1",
+     "eld_id": "SPE777",
+     "provider": "Secure Path INC"
+    },
+    {
+     "name": "SUN ELD",
+     "model": "ARN752",
+     "eld_id": "CZGS10",
+     "provider": "SUN ELD LLC"
+    },
+    {
+     "name": "Panda ELD",
+     "model": "PANDAELD1",
+     "eld_id": "PAELD1",
+     "provider": "Panda ELD"
+    },
+    {
+     "name": "GRAND ELD",
+     "model": "BGRS",
+     "eld_id": "GRD517",
+     "provider": "GRAND ELD LLC"
+    },
+    {
+     "name": "EXTREME ELD",
+     "model": "X3ME",
+     "eld_id": "EXT631",
+     "provider": "Extreme ELD"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-12",
+   "date": "2026-11-12",
+   "title": "REVOKED ELD: FMCSA Removed 121 ELDs from Registered ELDs List",
+   "replace_before": "2027-01-12",
+   "source": "https://eld.fmcsa.dot.gov/support/newsandevents",
+   "source_email": "https://eld.fmcsa.dot.gov/File/OpenKey/FMCSA_has_removed_121_ELDs_November_12_2026",
+   "devices": [
+    {
+     "name": ".ELD-Discounts",
+     "model": "LMU4230K",
+     "eld_id": "VB0G12",
+     "provider": "iConnect Inc."
+    },
+    {
+     "name": ".ELDSmartPhone",
+     "model": "LMU4230J",
+     "eld_id": "VB0G11",
+     "provider": "iConnect Inc."
+    },
+    {
+     "name": ".eTracELD",
+     "model": "LMU4230H",
+     "eld_id": "VB0G10",
+     "provider": "iConnect Inc."
+    },
+    {
+     "name": ".NoFeeELD",
+     "model": "LMU4230L",
+     "eld_id": "VB0G13",
+     "provider": "iConnect Inc."
+    },
+    {
+     "name": "1701 NCX ELD",
+     "model": "NCX1701",
+     "eld_id": "RFS6T7",
+     "provider": "National Carrier Exchange"
+    },
+    {
+     "name": "24HOS ELD / Android",
+     "model": "PT30",
+     "eld_id": "024HOS",
+     "provider": "24HOS ELD"
+    },
+    {
+     "name": "24HOS ELD / iOS",
+     "model": "PT30",
+     "eld_id": "024HOS",
+     "provider": "24HOS ELD"
+    },
+    {
+     "name": "AIKS ELOG BL",
+     "model": "BLE 4.1",
+     "eld_id": "WLI001",
+     "provider": "AikSphere Technologies Inc"
+    },
+    {
+     "name": "AIKS ELOG PICPLUS",
+     "model": "PCP4G",
+     "eld_id": "WLI001",
+     "provider": "AikSphere Technologies Inc"
+    },
+    {
+     "name": "Alert Gps Inc. ELD",
+     "model": "Alert ELD",
+     "eld_id": "ALERT1",
+     "provider": "Alert Gps Inc"
+    },
+    {
+     "name": "Ashavi Global",
+     "model": "ASHT01",
+     "eld_id": "ASHAV1",
+     "provider": "Ashavi Global"
+    },
+    {
+     "name": "ASMebook",
+     "model": "AGE001",
+     "eld_id": "ASMGPS",
+     "provider": "Auto Security & Monitoring Inc"
+    },
+    {
+     "name": "Astus ELD",
+     "model": "iOS & Astus",
+     "eld_id": "AELD01",
+     "provider": "Astus/ETL Electronique"
+    },
+    {
+     "name": "Astus ELD",
+     "model": "Astus & iOS",
+     "eld_id": "AELD01",
+     "provider": "Astus/ETL Electronique"
+    },
+    {
+     "name": "Astus ELD",
+     "model": "Astus & Android",
+     "eld_id": "AELD01",
+     "provider": "Astus/ETL Electronique"
+    },
+    {
+     "name": "Automile",
+     "model": "AUTOMILE BOX 2",
+     "eld_id": "AUTELD",
+     "provider": "AUTOMILE"
+    },
+    {
+     "name": "Axis TMS Logbook",
+     "model": "AX ONE",
+     "eld_id": "AXIS01",
+     "provider": "Axis TMS Corp"
+    },
+    {
+     "name": "Blue Link GPS",
+     "model": "BlueLink",
+     "eld_id": "WLI001",
+     "provider": "Eddy Stevens"
+    },
+    {
+     "name": "BreakerLog ELD",
+     "model": "BLELD-5 and higher",
+     "eld_id": "ELDMCB",
+     "provider": "Carrus Mobile, Inc."
+    },
+    {
+     "name": "Budget Trucker",
+     "model": "G3000",
+     "eld_id": "HOS001",
+     "provider": "Budget Trucker"
+    },
+    {
+     "name": "Budget Trucker",
+     "model": "G3000",
+     "eld_id": "HOS001",
+     "provider": "Budget Trucker"
+    },
+    {
+     "name": "CellutrakELD",
+     "model": "GEO81",
+     "eld_id": "ELDTRK",
+     "provider": "Cellutrak Inc."
+    },
+    {
+     "name": "CLD",
+     "model": "0.1",
+     "eld_id": "eldcld",
+     "provider": "Consolidated Bulk Carriers Corp"
+    },
+    {
+     "name": "Conti-GO Plug & Play ELD",
+     "model": "CONTIGO1",
+     "eld_id": "CTAI01",
+     "provider": "Conti-GO Transportation Technologies, LLC"
+    },
+    {
+     "name": "driveTIME",
+     "model": "Android & Geometris",
+     "eld_id": "DT0001",
+     "provider": "Cartasite"
+    },
+    {
+     "name": "driveTIME ELD",
+     "model": "iOS & Geometris",
+     "eld_id": "DT0001",
+     "provider": "Cartasite"
+    },
+    {
+     "name": "E7 LOGS",
+     "model": "E7LGV2",
+     "eld_id": "E7LG21",
+     "provider": "E7 LOGS CORP"
+    },
+    {
+     "name": "ELD Fleet",
+     "model": "R3002",
+     "eld_id": "RAV002",
+     "provider": "Raven"
+    },
+    {
+     "name": "ELD Fleet",
+     "model": "R3001",
+     "eld_id": "RAV001",
+     "provider": "Raven"
+    },
+    {
+     "name": "ELD logbook ISPP",
+     "model": "CTELD2",
+     "eld_id": "CTELD2",
+     "provider": "I.S.P.P. 9675868 Canada Inc."
+    },
+    {
+     "name": "ELD logbook ISPP",
+     "model": "CTELD2",
+     "eld_id": "CTELD2",
+     "provider": "I.S.P.P. 9675868 Canada Inc."
+    },
+    {
+     "name": "E-LOG",
+     "model": "1403",
+     "eld_id": "ELOG01",
+     "provider": "RM2J inc."
+    },
+    {
+     "name": "Elog Driver",
+     "model": "FM3001",
+     "eld_id": "SS17EL",
+     "provider": "My Safe Fleet"
+    },
+    {
+     "name": "E-Log Plus iOS",
+     "model": "ELPiOS",
+     "eld_id": "ELP010",
+     "provider": "E-Log Plus"
+    },
+    {
+     "name": "E-Log Plus Pacific Track",
+     "model": "ELP-PC100",
+     "eld_id": "ELP010",
+     "provider": "E-Log Plus"
+    },
+    {
+     "name": "E-Log Plus iOSI",
+     "model": "ELP-iOSI100",
+     "eld_id": "ELP010",
+     "provider": "E-Log Plus"
+    },
+    {
+     "name": "E-Log Plus IOSI iOSver",
+     "model": "ELP-iOS100i",
+     "eld_id": "ELP010",
+     "provider": "E-Log Plus"
+    },
+    {
+     "name": "E-Log Plus Pacific Track iOS",
+     "model": "ELP-PC110",
+     "eld_id": "ELP010",
+     "provider": "E-Log Plus"
+    },
+    {
+     "name": "EPG Connect iOS Phone",
+     "model": "EPG ELD 2",
+     "eld_id": "EPGIPH",
+     "provider": "EPG Solutions"
+    },
+    {
+     "name": "EPG Connect",
+     "model": "EPG ELD 1",
+     "eld_id": "EPGELD",
+     "provider": "EPG Solutions"
+    },
+    {
+     "name": "EPG Connect iOS Tablet",
+     "model": "EPG ELD 3",
+     "eld_id": "EPGIOS",
+     "provider": "EPG Solutions"
+    },
+    {
+     "name": "EZ DriverLog",
+     "model": "BlueLink",
+     "eld_id": "WLI001",
+     "provider": "EZ TRACK"
+    },
+    {
+     "name": "Ez ELD Tracking Management System",
+     "model": "EZELD4230",
+     "eld_id": "EZTELD",
+     "provider": "EZ TRACK"
+    },
+    {
+     "name": "FleetLink ELD",
+     "model": "FleetLink-ELD-GMS",
+     "eld_id": "FLELD1",
+     "provider": "Fleetmind Solutions"
+    },
+    {
+     "name": "Fleet-Tec ELD",
+     "model": "FT-ANDROID-GEOMETRIS",
+     "eld_id": "FTHOS1",
+     "provider": "Fleet-Tec Solutions Inc"
+    },
+    {
+     "name": "Geometris with Android",
+     "model": "-G3000",
+     "eld_id": "G4HHOS",
+     "provider": "G4H LLC"
+    },
+    {
+     "name": "GFI eLogs",
+     "model": "Android and iOS Xirgo XT6300",
+     "eld_id": "GFI001",
+     "provider": "GFI Systems Inc."
+    },
+    {
+     "name": "GPS FAST ELD",
+     "model": "GFE CANADA 2020",
+     "eld_id": "WLI001",
+     "provider": "GPS FAST LIMITED."
+    },
+    {
+     "name": "GpsBorder eLog",
+     "model": "BlueLink",
+     "eld_id": "WLI001",
+     "provider": "GpsBorder"
+    },
+    {
+     "name": "GPSi Fleet",
+     "model": "- G3000",
+     "eld_id": "TTELD1",
+     "provider": "GPSi"
+    },
+    {
+     "name": "HawkEye ELD BT3647",
+     "model": "BT3647",
+     "eld_id": "BT3647",
+     "provider": "Hawk Eye Log Global Technology Ltd"
+    },
+    {
+     "name": "HawkEye ELD IOSIX",
+     "model": "HELD01",
+     "eld_id": "HELD02",
+     "provider": "Hawk Eye Log Global Technology Ltd"
+    },
+    {
+     "name": "iFleetELD",
+     "model": "tisels1",
+     "eld_id": "TISELD",
+     "provider": "Transportation Information Systems"
+    },
+    {
+     "name": "IntegrityELD",
+     "model": "ELD-GPS-LMU",
+     "eld_id": "INT001",
+     "provider": "Integrity Fleet Solutions"
+    },
+    {
+     "name": "IntegrityELD",
+     "model": "ELD-S",
+     "eld_id": "INT001",
+     "provider": "Integrity Fleet Solutions"
+    },
+    {
+     "name": "Isotrak Mobile Compliance Pack",
+     "model": "CalAmp LMU-3640",
+     "eld_id": "IMCP01",
+     "provider": "Isotrak Inc."
+    },
+    {
+     "name": "Isotrak Mobile Compliance Pack",
+     "model": "CalAmp LMU-4233",
+     "eld_id": "IMCP01",
+     "provider": "Isotrak Inc."
+    },
+    {
+     "name": "Isotrak Mobile Compliance Pack",
+     "model": "G3000",
+     "eld_id": "IMCP01",
+     "provider": "Isotrak Inc."
+    },
+    {
+     "name": "Keystone by Irdeto with Geotab Drive App",
+     "model": "GO9, GO9B",
+     "eld_id": "IRDKST",
+     "provider": "Keystone by Irdeto"
+    },
+    {
+     "name": "KTELD Pro",
+     "model": "GNX-6",
+     "eld_id": "kteldp",
+     "provider": "10207110 CANADA INC."
+    },
+    {
+     "name": "LB Tech HOS (Android ELM327)",
+     "model": "LBT26009",
+     "eld_id": "ELDLB1",
+     "provider": "LB Technology Inc."
+    },
+    {
+     "name": "LB Tech HOS (Android Geometris)",
+     "model": "LBT26010",
+     "eld_id": "ELDLB1",
+     "provider": "LB Technology Inc."
+    },
+    {
+     "name": "LB Tech HOS (iOS Geometris)",
+     "model": "LBT26011",
+     "eld_id": "ELDLB1",
+     "provider": "LB Technology Inc."
+    },
+    {
+     "name": "LogIT ELD",
+     "model": "LogIT ELD0712",
+     "eld_id": "LGTELD",
+     "provider": "LogIT ELD"
+    },
+    {
+     "name": "MapAnything ELD Lite",
+     "model": "MapAnything ELD Lite",
+     "eld_id": "HOS001",
+     "provider": "MapAnything ELD Lite"
+    },
+    {
+     "name": "MapAnything ELD Lite",
+     "model": "com.mapanything.eldlite",
+     "eld_id": "HOS001",
+     "provider": "MapAnything ELD Lite"
+    },
+    {
+     "name": "MegaELD",
+     "model": "BlueLink",
+     "eld_id": "WLI001",
+     "provider": "United Bus Technology"
+    },
+    {
+     "name": "MobileTRAQ ELD Link1",
+     "model": "MA-MBLT-ELD1",
+     "eld_id": "WLI001",
+     "provider": "Mobile Awareness, LLC"
+    },
+    {
+     "name": "NexTraq ELD Android",
+     "model": "1.0 and above",
+     "eld_id": "HOS001",
+     "provider": "NexTraq"
+    },
+    {
+     "name": "NexTraq ELD iOS",
+     "model": "1.0 and above",
+     "eld_id": "HOS001",
+     "provider": "NexTraq"
+    },
+    {
+     "name": "Orion ELD (Android Version)",
+     "model": "PT30",
+     "eld_id": "STAR01",
+     "provider": "Orion ELD"
+    },
+    {
+     "name": "Orion ELD (iOS Version)",
+     "model": "PT30",
+     "eld_id": "STAR01",
+     "provider": "Orion ELD"
+    },
+    {
+     "name": "Phantom ELD / Android",
+     "model": "PT30",
+     "eld_id": "PHNT0M",
+     "provider": "Phantom ELD"
+    },
+    {
+     "name": "Phantom ELD / iOS",
+     "model": "PT30",
+     "eld_id": "PHNT0M",
+     "provider": "Phantom ELD"
+    },
+    {
+     "name": "PMS Electronic Logging Device",
+     "model": "PMSE01",
+     "eld_id": "PMSELD",
+     "provider": "Propane Management Systems"
+    },
+    {
+     "name": "PrePass ELD",
+     "model": "PPELD100",
+     "eld_id": "PPELD1",
+     "provider": "HELP Inc. Provider of PrePass"
+    },
+    {
+     "name": "PRO-ELOG",
+     "model": "PRO4230_HSPA",
+     "eld_id": "414230",
+     "provider": "Propel GPS, LLC"
+    },
+    {
+     "name": "Ready Fleet ELD",
+     "model": "iOS and Geometris",
+     "eld_id": "RFELD1",
+     "provider": "Ready Wireless"
+    },
+    {
+     "name": "Ready Fleet ELD",
+     "model": "iOS and Calamp 3640",
+     "eld_id": "RFELD1",
+     "provider": "Ready Wireless"
+    },
+    {
+     "name": "Ready Fleet ELD",
+     "model": "Android and Calamp 3640",
+     "eld_id": "RFELD1",
+     "provider": "Ready Wireless"
+    },
+    {
+     "name": "Ready Fleet ELD",
+     "model": "Android and Geometris",
+     "eld_id": "RFELD1",
+     "provider": "Ready Wireless"
+    },
+    {
+     "name": "Red Dog Elog",
+     "model": "RD0001",
+     "eld_id": "RD0001",
+     "provider": "Smart IOT Technology LLD dba Reddog Logistics"
+    },
+    {
+     "name": "Shotgun Rider",
+     "model": "SR1",
+     "eld_id": "SR_MTN",
+     "provider": "Messenger Terabit Networks, Inc."
+    },
+    {
+     "name": "Smart Truck ELD",
+     "model": "TNG JS V06",
+     "eld_id": "ELDTN1",
+     "provider": "Smart Truck ELD"
+    },
+    {
+     "name": "Smarttruckpro",
+     "model": "HOS900",
+     "eld_id": "HOS900",
+     "provider": "Smarttruckpro"
+    },
+    {
+     "name": "Sprint ELD Android",
+     "model": "PT30",
+     "eld_id": "SPR1NT",
+     "provider": "Sprint ELD"
+    },
+    {
+     "name": "Sprint ELD iOS",
+     "model": "PT30",
+     "eld_id": "SPR1NT",
+     "provider": "Sprint ELD"
+    },
+    {
+     "name": "StreetEagle ELD",
+     "model": "ELDSAMTAB",
+     "eld_id": "SEELD3",
+     "provider": "InSight Mobile Data, Inc."
+    },
+    {
+     "name": "StreetEagle ELD with Samsung Galaxy Tab E (Verizon)",
+     "model": "ELDSAM",
+     "eld_id": "ELDSAM",
+     "provider": "InSight Mobile Data, Inc."
+    },
+    {
+     "name": "StreetEagle ELD with SE Compliance Tablet",
+     "model": "ELDCOM",
+     "eld_id": "ELDCOM",
+     "provider": "InSight Mobile Data, Inc."
+    },
+    {
+     "name": "StreetEagle ELD with SE Utility Tablet",
+     "model": "ELDSEU",
+     "eld_id": "ELDSEU",
+     "provider": "InSight Mobile Data, Inc."
+    },
+    {
+     "name": "Super Dispatch ELD",
+     "model": "PT30_953C",
+     "eld_id": "2Xy8aB",
+     "provider": "Super Dispatch"
+    },
+    {
+     "name": "Super ELD",
+     "model": "ELD 2.0",
+     "eld_id": "2Xy8aB",
+     "provider": "Super Dispatch"
+    },
+    {
+     "name": "SyncUP FLEET HOS",
+     "model": "SyncUP FLEET HOS 1.0",
+     "eld_id": "TMOELD",
+     "provider": "T-Mobile USA, Inc."
+    },
+    {
+     "name": "SynodicELD",
+     "model": "SYNELD-V010420",
+     "eld_id": "SY1076",
+     "provider": "Synodic Inc."
+    },
+    {
+     "name": "TheTMS ELD Product Solution",
+     "model": "1.118",
+     "eld_id": "60215",
+     "provider": "THETMS Inc"
+    },
+    {
+     "name": "Transmission",
+     "model": "Transmission 1.0",
+     "eld_id": "TMSN01",
+     "provider": "Transmission, LLC"
+    },
+    {
+     "name": "Trip ELD (Android)",
+     "model": "PT30",
+     "eld_id": "TRIP77",
+     "provider": "Trip ELD"
+    },
+    {
+     "name": "Trip ELD (iOS)",
+     "model": "PT30",
+     "eld_id": "TRIP77",
+     "provider": "Trip ELD"
+    },
+    {
+     "name": "TruckishELD",
+     "model": "TE1",
+     "eld_id": "TRUELD",
+     "provider": "Truckish"
+    },
+    {
+     "name": "UNIS Drive",
+     "model": "UNIS01",
+     "eld_id": "UNIS01",
+     "provider": "UNIS Technology LLC"
+    },
+    {
+     "name": "Uptake ELD",
+     "model": "UP001",
+     "eld_id": "UPELD1",
+     "provider": "Uptake Technologies, Inc"
+    },
+    {
+     "name": "Vector ELD Android",
+     "model": "PT30",
+     "eld_id": "VCTR10",
+     "provider": "Vector ELD"
+    },
+    {
+     "name": "Vector ELD iOS",
+     "model": "PT30",
+     "eld_id": "VCTR10",
+     "provider": "Vector ELD"
+    },
+    {
+     "name": "V-Series with iOn Hours",
+     "model": "- G3000",
+     "eld_id": "HOS001",
+     "provider": "CalAmp Inc"
+    },
+    {
+     "name": "Xpert ELD",
+     "model": "N775G",
+     "eld_id": "0X2P3R",
+     "provider": "XPERT-IT SOLUTIONS INC."
+    },
+    {
+     "name": "ZoomLog",
+     "model": "ZML001",
+     "eld_id": "ZML001",
+     "provider": "Beacon Innovations Group Inc."
+    },
+    {
+     "name": "BELLFAM ELD",
+     "model": "BRS",
+     "eld_id": "BRS114",
+     "provider": "Bellfam"
+    },
+    {
+     "name": "LOOKTRUCK ELD",
+     "model": "LTRU",
+     "eld_id": "LRS203",
+     "provider": "LUCK TRUCK LLC"
+    },
+    {
+     "name": "SUPPORT ELD",
+     "model": "SRS",
+     "eld_id": "SRS234",
+     "provider": "Suport ELD"
+    },
+    {
+     "name": "TRANSIT ELD",
+     "model": "TRANSITELD1",
+     "eld_id": "TRSTE1",
+     "provider": "Transit Eld Inc"
+    },
+    {
+     "name": "FORZA ELD",
+     "model": "4ZALD",
+     "eld_id": "FRZ616",
+     "provider": "10th Street LLC"
+    },
+    {
+     "name": "Apex Ultima",
+     "model": "Android & IOS",
+     "eld_id": "AELD01",
+     "provider": "Apex ELD Inc"
+    },
+    {
+     "name": "Optima ELD",
+     "model": "OPTELD",
+     "eld_id": "OPTIMA",
+     "provider": "MBM OPTIMA TECH"
+    },
+    {
+     "name": "NEW ELD WORLD",
+     "model": "NEW 001",
+     "eld_id": "NEW001",
+     "provider": "NEW ELD WORLD INC"
+    },
+    {
+     "name": "LOG PLUS ELD",
+     "model": "LRS",
+     "eld_id": "LRS148",
+     "provider": "Qitom Corp"
+    },
+    {
+     "name": "RT ELD Plus - ACCURATE PLUS SE",
+     "model": "RT-PLUS-BLE1200",
+     "eld_id": "RTPS12",
+     "provider": "Rollingtrans"
+    },
+    {
+     "name": "ELD ORIENT",
+     "model": "ORIENT17",
+     "eld_id": "ORNT77",
+     "provider": "SarkisTruck LLC (f/k/a ORIENT ELD)"
+    },
+    {
+     "name": "DY+ ELD",
+     "model": "PT30",
+     "eld_id": "DYE123",
+     "provider": "YUSUF WORLD GLOBAL LLC"
+    },
+    {
+     "name": "ZeroMaxELD",
+     "model": "ZEROMAXELD1",
+     "eld_id": "ZROMX1",
+     "provider": "Zeromax ELD"
+    },
+    {
+     "name": "ZIGZAG ELD",
+     "model": "ZGZ",
+     "eld_id": "ZGZ001",
+     "provider": "ZIGZAG SOLUTIONS LLC"
+    }
+   ]
+  }
+ ]
+}

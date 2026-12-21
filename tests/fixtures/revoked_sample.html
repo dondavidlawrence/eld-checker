@@ -1,0 +1,13 @@
+<!-- Test fixture shaped like FMCSA's plain-table page
+     https://eld.fmcsa.dot.gov/list/GetListOfELDs?listType=Revoked
+     (the revoked page adds Status and Date columns). Rows are copied from
+     FMCSA's list as read on 2026-12-21; long text is shortened. -->
+<html><body>
+<table>
+<tr><th>Download</th><th>Device Name</th><th>Model Number</th><th>Software Version</th><th>ELD Identifier</th><th>Image</th><th>User Manual</th><th>Company</th><th>Status</th><th>Date</th><th>Phone</th><th>Email</th></tr>
+<tr><td></td><td>ABC ELD</td><td>ABCD</td><td>2.21 and above</td><td>ABC281</td><td><a href="#">Download</a></td><td><a href="#">Download</a></td><td>ABC ELD LLC</td><td>Revoked</td><td>12-15-2026</td><td>-</td><td>-</td></tr>
+<tr><td></td><td>AIKS ELOG PICPLUS</td><td>PCP4G</td><td>3.9.6 or Higher</td><td>WLI001</td><td></td><td></td><td>AikSphere Technologies Inc</td><td>Revoked</td><td>11-12-2026</td><td>-</td><td>-</td></tr>
+<tr><td></td><td>ELD Fleet</td><td>G3000 (iOS)</td><td>2116.210920 &amp; up</td><td>ELDFLT</td><td></td><td></td><td>GPS Trackit</td><td>Self Revoked</td><td>02-02-2023</td><td>-</td><td>-</td></tr>
+<tr><td colspan="12">detail row that should be skipped</td></tr>
+</table>
+</body></html>

@@ -1,0 +1,205 @@
+{
+ "about": "A small, partial snapshot of FMCSA's ELD lists, copied by hand from https://eld.fmcsa.dot.gov/List on 2026-12-21 so the tests and the demo run offline. It is NOT the full list and goes out of date. Live checks read FMCSA's site directly.",
+ "checked_at": "2026-12-21T15:00:00Z",
+ "source": "https://eld.fmcsa.dot.gov/List",
+ "records": [
+  {
+   "name": "\"Compliance Now\" Hours of Service",
+   "model": "Android & CalAmp 4230",
+   "software_version": "11.1",
+   "eld_id": "GEO001",
+   "company": "Geosavi ELD",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "!TT ELD Hours of Service",
+   "model": "TT 50",
+   "software_version": "5.0.1 and higher",
+   "eld_id": "TTELD5",
+   "company": "TT ELD Inc",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "\"All-In-One\" ELD by HOS247",
+   "model": "FLT4",
+   "software_version": "4.1 and up",
+   "eld_id": "247HOS",
+   "company": "HOS247 LLC",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "\"Prime8\" ELD by Gorilla Safety",
+   "model": "GS0001",
+   "software_version": "5.12 And Above",
+   "eld_id": "GS0001",
+   "company": "Gorilla Fleet Safety, LLC",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "Contractors E Logs - FJ2500",
+   "model": "FJ2500LA",
+   "software_version": "4.6.2",
+   "eld_id": "FJ2500",
+   "company": "EquipmentShare",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "ELDNEX / Android",
+   "model": "8ELXDN",
+   "software_version": "V5.1",
+   "eld_id": "NEX285",
+   "company": "ELDNEX",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "NEW ELD WORLD 2v",
+   "model": "NEW 003",
+   "software_version": "2.0.0",
+   "eld_id": "NEW003",
+   "company": "NEW ELD WORLD INC",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "\"DataTrack247 ELD\"",
+   "model": "DT247-BT-ELD",
+   "software_version": "5.4.5 and up",
+   "eld_id": "WLI001",
+   "company": "Tamir Alima",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "#1 ELD by HOS247",
+   "model": "FLT3",
+   "software_version": "2.300 and up",
+   "eld_id": "247ELD",
+   "company": "HOS247 LLC",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "1ELD",
+   "model": "CTG4",
+   "software_version": "2.H",
+   "eld_id": "CTG4BT",
+   "company": "Cartrack USA",
+   "status": "Registered",
+   "date": null
+  },
+  {
+   "name": "ABC ELD",
+   "model": "ABCD",
+   "software_version": "2.21 and above",
+   "eld_id": "ABC281",
+   "company": "ABC ELD LLC",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "Counting Trucks ELD",
+   "model": "1.0",
+   "software_version": "1.0",
+   "eld_id": "CTELD1",
+   "company": "Counting Trucks",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "ELD88 LLC",
+   "model": "PT-30",
+   "software_version": "1.0",
+   "eld_id": "ELD880",
+   "company": "ELD 88 LLC",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "EXTREME ELD",
+   "model": "X3ME",
+   "software_version": "2.90 and up",
+   "eld_id": "EXT631",
+   "company": "Extreme ELD",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "GRAND ELD",
+   "model": "BGRS",
+   "software_version": "2.99.11 and higher",
+   "eld_id": "GRD517",
+   "company": "GRAND ELD LLC",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "INFINITY ELD",
+   "model": "IRS",
+   "software_version": "2.24 or higher",
+   "eld_id": "IRS198",
+   "company": "SIMPLY PASSION, LLC",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "Panda ELD",
+   "model": "PANDAELD1",
+   "software_version": "1.0.0 or higher",
+   "eld_id": "PAELD1",
+   "company": "Panda ELD",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "SECURE PATH ELD",
+   "model": "SECURE1",
+   "software_version": "1.0.0 or higher",
+   "eld_id": "SPE777",
+   "company": "Secure Path INC",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "SUN ELD",
+   "model": "ARN752",
+   "software_version": "1.0.0",
+   "eld_id": "CZGS10",
+   "company": "SUN ELD LLC",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "Zippy ELD PT30 for Android",
+   "model": "ZPT30A",
+   "software_version": "1.2 and Higher",
+   "eld_id": "3EFF2B",
+   "company": "Zippy ELD",
+   "status": "Revoked",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "TT ELD PT30",
+   "model": "ARN752",
+   "software_version": "4.4.7 and higher",
+   "eld_id": "CZGS10",
+   "company": "TT ELD Inc",
+   "status": "Revoked",
+   "date": "2025-09-04"
+  },
+  {
+   "name": "AIKS ELOG PICPLUS",
+   "model": "PCP4G",
+   "software_version": "3.9.6 or Higher",
+   "eld_id": "WLI001",
+   "company": "AikSphere Technologies Inc",
+   "status": "Revoked",
+   "date": "2026-11-12"
+  }
+ ]
+}
