@@ -38,6 +38,20 @@ def snap():
 
 
 class ParseTests(unittest.TestCase):
+    def test_live_revocation_date_cell_keeps_notice_deadline(self):
+        fixture = (FIXTURES / "revoked_sample.html").read_text()
+        self.assertIn("12-15-2026", fixture)
+        records = parse_list_html(fixture.replace("12-15-2026", "<span>1797361713</span> 12-15-2026"), "Revoked")
+        data = Dataset(records, "2026-12-21T12:00:00Z", "live")
+        result = check("ABC281", data, load_notices(), today=TODAY)
+        self.assertEqual(result.matches[0].record.date, "2026-12-15")
+        self.assertEqual(result.matches[0].deadline, "2027-02-14")
+
+    def test_unknown_snapshot_does_not_imply_missing_from_live_lists(self):
+        result = check("ZZZ999", snap(), load_notices(), today=TODAY)
+        self.assertIn("bundled FMCSA sample", result.headline)
+        self.assertIn("not a live status check", result.headline)
+
     def test_registered_page(self):
         records = parse_list_html((FIXTURES / "registered_sample.html").read_text(), "Registered")
         self.assertEqual(len(records), 3)
