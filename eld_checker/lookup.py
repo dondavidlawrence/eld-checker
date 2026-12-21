@@ -193,9 +193,11 @@ def check(
 
     if not primary:
         result.status = NOT_FOUND
-        result.headline = (
-            f"{query}{' / ' + label if label else ''} is not on FMCSA's registered or revoked ELD list."
+        scope = (
+            "the bundled FMCSA sample; this is not a live status check"
+            if dataset.mode == "snapshot" else "the FMCSA lists read for this check"
         )
+        result.headline = f"{query}{' / ' + label if label else ''} was not found in {scope}."
         result.guidance = [
             "Check the spelling, or search by device name. The ELD identifier is the short "
             "code FMCSA lists for each device; the provider can confirm yours.",
