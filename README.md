@@ -30,11 +30,11 @@ FMCSA revoked **121 ELDs on November 12, 2026** (replace before **January 12, 20
 
 Checking a device sounds simple, but FMCSA's lists have a trap: **the ELD identifier is not unique.** On December 21, 2026:
 
-- `WLI001` is the identifier of a device on the **registered** list (DataTrack247 ELD) and of **eight** devices on the **revoked** list, from several different companies.
+- `WLI001` appears on both the registered and revoked lists, under different device names and providers.
 - `CZGS10` with model `ARN752` belongs to two different revoked devices from two different companies, revoked 15 months apart.
 - FORZA ELD was in the November 12 revocation notice and was reinstated on November 18, so an old notice is not the same as today's list.
 
-A quick search on the ID alone can give the wrong answer. This tool is built around that problem. I ran a 20-truck fleet for seven years and now train new drivers, and I wanted a check a small carrier can trust without reading two long lists by hand.
+A quick search on the ID alone can give the wrong answer. This tool is built around that problem. I ran a motor carrier for seven years and now train new drivers, and I built this to help small carriers narrow down which official records to review.
 
 ## How it answers
 
@@ -43,7 +43,7 @@ A quick search on the ID alone can give the wrong answer. This tool is built aro
 | **Registered** | One device matched, and it's on FMCSA's registered list. |
 | **Revoked** | One device matched, and it's on the revoked list. The replace-by date is shown only if an FMCSA notice lists that exact device. |
 | **Multiple matches** | More than one device matched. All of them are shown side by side, each with its own status, and you pick yours by model number (or by name and company when the model is shared too). It never picks one for you. |
-| **Not found** | Not on either list. |
+| **Not found** | No match in the lists read for the check, or in the bundled sample in snapshot mode. |
 | **Couldn't verify** | FMCSA's site couldn't be read. No answer is shown, not even an older one. |
 
 Rules it follows:
@@ -95,7 +95,7 @@ Exit codes for scripts: `0` registered, `1` revoked or multiple matches, `3` not
 python -m unittest -v
 ```
 
-27 tests cover reading FMCSA's list pages, exact-ID-first ordering, shared IDs across both lists, a shared ID and model, name matches, model and name narrowing, notice deadlines (including a revocation on a different date and a reinstated device), duplicate rows, the "Couldn't verify" path, snapshot labels, exit codes, JSON, and HTML escaping on the web page. The parsing tests use HTML fixtures in `tests/fixtures/` shaped like FMCSA's pages, with rows copied from them.
+29 tests cover reading FMCSA's list pages, exact-ID-first ordering, shared IDs across both lists, a shared ID and model, name matches, model and name narrowing, notice deadlines (including a revocation on a different date and a reinstated device), duplicate rows, the "Couldn't verify" path, snapshot labels, exit codes, JSON, and HTML escaping on the web page. The parsing tests use HTML fixtures in `tests/fixtures/` shaped like FMCSA's pages, with rows copied from them.
 
 ## Limits
 
