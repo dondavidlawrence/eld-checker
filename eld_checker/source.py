@@ -122,6 +122,12 @@ def _iso_date(value: str | None) -> str | None:
     """FMCSA lists dates as MM-DD-YYYY. Return YYYY-MM-DD, or None if blank."""
     if not value:
         return None
+    # FMCSA may place a numeric sort timestamp in the same cell as the date.
+    # Use the displayed date, not the timestamp, to match the official notice.
+    value = value.strip()
+    prefixed = re.fullmatch(r"[0-9]{9,11}\s+([0-9]{2}-[0-9]{2}-[0-9]{4})", value)
+    if prefixed:
+        value = prefixed.group(1)
     for fmt in ("%m-%d-%Y", "%m/%d/%Y", "%Y-%m-%d"):
         try:
             return datetime.strptime(value.strip(), fmt).date().isoformat()
