@@ -1,5 +1,11 @@
 # ELD Checker
 
+<!-- weekly-live-check -->
+**Last checked:** Not yet run; no live verification result.
+<!-- /weekly-live-check -->
+
+The weekly GitHub Actions health check reads both official FMCSA lists and runs a sample device lookup. The result is evidence of that specific run, not a real-time certification. A failed read replaces the previous report with "Couldn't verify"; the demo snapshot is unchanged. Revocation-notice deadlines still depend on the bundled notices file.
+
 **[Try the demo](https://donalddlawrence.com/eld-checker-demo.html)** — Explore a dated, partial sample of ELD registrations and revocations; verify current status on FMCSA’s official lists.
 
 ![ELD Checker screenshot: example identifier ABC281 in a dated, partial FMCSA list snapshot with notice deadline.](docs/live-demo-screenshot-2026-12-22.jpg)
@@ -101,7 +107,7 @@ Exit codes for scripts: `0` registered, `1` revoked or multiple matches, `3` not
 python -m unittest -v
 ```
 
-29 tests cover reading FMCSA's list pages, exact-ID-first ordering, shared IDs across both lists, a shared ID and model, name matches, model and name narrowing, notice deadlines (including a revocation on a different date and a reinstated device), duplicate rows, the "Couldn't verify" path, snapshot labels, exit codes, JSON, and HTML escaping on the web page. The parsing tests use HTML fixtures in `tests/fixtures/` shaped like FMCSA's pages, with rows copied from them.
+The tests cover reading FMCSA's list pages, exact-ID-first ordering, shared IDs across both lists, a shared ID and model, name matches, model and name narrowing, notice deadlines (including a revocation on a different date and a reinstated device), duplicate rows, the "Couldn't verify" path, snapshot labels, exit codes, JSON, and HTML escaping on the web page. The parsing tests use HTML fixtures in `tests/fixtures/` shaped like FMCSA's pages, with rows copied from them.
 
 ## Limits
 

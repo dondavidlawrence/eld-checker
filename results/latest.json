@@ -1,0 +1,10 @@
+{
+  "attempted_at": null,
+  "status": "Not yet run",
+  "data_checked_at": null,
+  "counts": null,
+  "example_lookup": null,
+  "note": "No live verification has been run yet.",
+  "source": "https://eld.fmcsa.dot.gov/List",
+  "run_url": null
+}
