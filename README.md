@@ -1,7 +1,7 @@
 # ELD Checker
 
 <!-- weekly-live-check -->
-**Last checked:** Not yet run; no live verification result.
+**Last checked:** 2026-12-23 13:39:49 UTC — Verified both live FMCSA lists (808 registered rows; 515 revoked rows). [Latest report](results/latest.json). [Actions run](https://github.com/dondavidlawrence/eld-checker/actions/runs/51346154887).
 <!-- /weekly-live-check -->
 
 The weekly GitHub Actions health check reads both official FMCSA lists and runs a sample device lookup. The result is evidence of that specific run, not a real-time certification. A failed read replaces the previous report with "Couldn't verify"; the demo snapshot is unchanged. Revocation-notice deadlines still depend on the bundled notices file.

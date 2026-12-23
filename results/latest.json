@@ -1,10 +1,17 @@
 {
-  "attempted_at": null,
-  "status": "Not yet run",
-  "data_checked_at": null,
-  "counts": null,
-  "example_lookup": null,
-  "note": "No live verification has been run yet.",
+  "attempted_at": "2026-12-23T13:39:49+00:00",
+  "status": "Verified",
+  "data_checked_at": "2026-12-23T13:39:49+00:00",
+  "counts": {
+    "registered": 808,
+    "revoked": 515
+  },
+  "example_lookup": {
+    "query": "ABC281",
+    "status": "Revoked",
+    "matches": 1
+  },
+  "note": "This is a point-in-time check, not a compliance certification.",
   "source": "https://eld.fmcsa.dot.gov/List",
-  "run_url": null
+  "run_url": "https://github.com/dondavidlawrence/eld-checker/actions/runs/51346154887"
 }
