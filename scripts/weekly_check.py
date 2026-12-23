@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 RESULT_PATH = Path("results/latest.json")
+DATASET_PATH = Path("results/eld-list.json")
 README_PATH = Path("README.md")
 MARKER = "<!-- weekly-live-check -->"
 END_MARKER = "<!-- /weekly-live-check -->"
@@ -27,6 +28,7 @@ def collect(preflight_failed=False):
         "data_checked_at": None,
         "counts": None,
         "example_lookup": None,
+        "records": [],
         "note": "This is a point-in-time check, not a compliance certification.",
         "source": "https://eld.fmcsa.dot.gov/List",
         "run_url": None,
@@ -47,6 +49,23 @@ def collect(preflight_failed=False):
         counts = {key: dataset.counts.get(key, 0) for key in ("registered", "revoked")}
         if dataset.mode != "live" or any(n <= 0 for n in counts.values()):
             raise SourceUnavailable("Both lists must contain parsed records.")
+        # Export only the public fields needed for lookup, never contact details.
+        rows = []
+        for record in dataset.records:
+            raw_status = record.status.strip()
+            if record.revoked:
+                status = "Revoked"
+            elif raw_status.casefold() == "registered":
+                status = "Registered"
+            else:
+                raise SourceUnavailable("Unexpected ELD list status.")
+            rows.append({"id": record.eld_id, "name": record.name,
+                         "model": record.model, "company": record.company,
+                         "status": status, "listed_status": raw_status,
+                         "date": record.date})
+        if any(sum(r["status"] == key.title() for r in rows) != n
+               for key, n in counts.items()):
+            raise SourceUnavailable("Parsed status counts do not agree with list counts.")
         lookup = check(QUERY, dataset, load_notices())
         if lookup.mode != "live" or lookup.status == COULDNT_VERIFY:
             raise SourceUnavailable("Example lookup could not be verified.")
@@ -54,6 +73,7 @@ def collect(preflight_failed=False):
             status="Verified",
             data_checked_at=dataset.checked_at,
             counts=counts,
+            records=rows,
             example_lookup={"query": QUERY, "status": lookup.status,
                             "matches": len(lookup.matches)},
         )
@@ -65,7 +85,7 @@ def collect(preflight_failed=False):
     return result
 
 
-def publish(result, readme=README_PATH, output=RESULT_PATH):
+def publish(result, readme=README_PATH, output=RESULT_PATH, dataset_output=DATASET_PATH):
     timestamp = result["attempted_at"].replace("T", " ").replace("+00:00", " UTC")
     if result["status"] == "Verified":
         counts = result["counts"]
@@ -82,7 +102,13 @@ def publish(result, readme=README_PATH, output=RESULT_PATH):
         raise ValueError("Expected exactly one weekly check marker in README.")
     body = re.sub(pattern, lambda _: f"{MARKER}\n{line}\n{END_MARKER}", body, flags=re.S)
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    report = {k: v for k, v in result.items() if k != "records"}
+    output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    dataset_output.parent.mkdir(parents=True, exist_ok=True)
+    export = {k: result[k] for k in ("attempted_at", "status", "data_checked_at", "counts", "source", "records")}
+    export["schema_version"] = 1
+    # Failure publishes an empty dataset; never reuse a successful prior export.
+    dataset_output.write_text(json.dumps(export, separators=(",", ":")) + "\n", encoding="utf-8")
     readme.write_text(body, encoding="utf-8")
 
 
@@ -92,7 +118,7 @@ def main():
     args = parser.parse_args()
     result = collect(args.preflight_failed)
     publish(result)
-    print(json.dumps(result, indent=2))
+    print(json.dumps({k: v for k, v in result.items() if k != "records"}, indent=2))
     # The workflow commits this report even if the check returned 1.
     return 0 if result["status"] == "Verified" else 1
 

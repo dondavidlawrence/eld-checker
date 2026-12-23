@@ -4,9 +4,9 @@
 **Last checked:** 2026-12-23 13:39:49 UTC — Verified both live FMCSA lists (808 registered rows; 515 revoked rows). [Latest report](results/latest.json). [Actions run](https://github.com/dondavidlawrence/eld-checker/actions/runs/51346154887).
 <!-- /weekly-live-check -->
 
-The weekly GitHub Actions health check reads both official FMCSA lists and runs a sample device lookup. The result is evidence of that specific run, not a real-time certification. A failed read replaces the previous report with "Couldn't verify"; the demo snapshot is unchanged. Revocation-notice deadlines still depend on the bundled notices file.
+The daily GitHub Actions health check reads both official FMCSA lists and runs a sample device lookup. It also publishes a [machine-readable data export](results/eld-list.json) for the portfolio lookup. This is a dated copy, not an on-demand live check or a certification. If either list cannot be verified, both the latest report and dataset are replaced with "Couldn't verify" and no device rows. The browser refuses data older than 36 hours and never falls back to the practice sample. Revocation-notice deadlines in the CLI still depend on the bundled notices file.
 
-**[Try the demo](https://donalddlawrence.com/eld-checker-demo.html)** — Explore a dated, partial sample of ELD registrations and revocations; verify current status on FMCSA’s official lists.
+**[Try the demo](https://donalddlawrence.com/eld-checker-demo.html)** — Search the daily-verified FMCSA data or switch to a dated practice sample; verify current status on FMCSA’s official lists.
 
 ![ELD Checker screenshot: example identifier ABC281 in a dated, partial FMCSA list snapshot with notice deadline.](docs/live-demo-screenshot-2026-12-22.jpg)
 

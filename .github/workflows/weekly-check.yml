@@ -1,8 +1,8 @@
-name: Weekly FMCSA live check
+name: Daily FMCSA live check
 
 on:
   schedule:
-    - cron: '23 12 * * 1'
+    - cron: '23 12 * * *'
   workflow_dispatch:
 
 permissions:
@@ -49,10 +49,10 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md results/latest.json
+          git add -- README.md results/latest.json results/eld-list.json
           if git diff --cached --quiet; then
             echo 'No report changes to commit.'
           else
-            git commit -m 'Record weekly FMCSA live check'
+            git commit -m 'Record daily FMCSA live check'
             git push origin HEAD
           fi
