@@ -6,11 +6,11 @@
 
 The daily GitHub Actions health check reads both official FMCSA lists and runs a sample device lookup. It also publishes a [machine-readable data export](results/eld-list.json) for the portfolio lookup. This is a dated copy, not an on-demand live check or a certification. If either list cannot be verified, both the latest report and dataset are replaced with "Couldn't verify" and no device rows. The browser refuses data older than 36 hours and never falls back to the practice sample. Revocation-notice deadlines in the CLI still depend on the bundled notices file.
 
-**[Try the demo](https://donalddlawrence.com/eld-checker-demo.html)** — Search the daily-verified FMCSA data or switch to a dated practice sample; verify current status on FMCSA’s official lists.
+**[Open the ELD Checker](https://donalddlawrence.com/eld-checker-demo.html)** — Search the daily-verified FMCSA data or switch to a dated practice sample; verify current status on FMCSA’s official lists.
 
 ![ELD Checker screenshot: example identifier ABC281 in a dated, partial FMCSA list snapshot with notice deadline.](docs/live-demo-screenshot-2026-12-22.jpg)
 
-*Live demo screenshot: dated, partial sample; confirm current status directly with FMCSA.*
+*Historical practice-mode screenshot (Dec. 22); the daily-verified lookup is now available above.*
 
 Type an ELD identifier, device name or model, and it tells you whether that electronic logging device is on FMCSA's **registered** list, its **revoked** list, or **neither**. When FMCSA's revocation notice gives a replace-by date for that exact device, it shows the date and how many days are left.
 
