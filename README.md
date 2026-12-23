@@ -121,3 +121,5 @@ tests/          unit tests and HTML fixtures
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/3ef801fa-a8d4-483a-808e-7dd3e8564ec1" />
