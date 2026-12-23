@@ -2,6 +2,10 @@
 
 **[Try the demo](https://donalddlawrence.com/eld-checker-demo.html)** — Explore a dated, partial sample of ELD registrations and revocations; verify current status on FMCSA’s official lists.
 
+![ELD Checker screenshot: example identifier ABC281 in a dated, partial FMCSA list snapshot with notice deadline.](docs/live-demo-screenshot-2026-12-22.jpg)
+
+*Live demo screenshot: dated, partial sample; confirm current status directly with FMCSA.*
+
 Type an ELD identifier, device name or model, and it tells you whether that electronic logging device is on FMCSA's **registered** list, its **revoked** list, or **neither**. When FMCSA's revocation notice gives a replace-by date for that exact device, it shows the date and how many days are left.
 
 ```
@@ -121,5 +125,3 @@ tests/          unit tests and HTML fixtures
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
-<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/3ef801fa-a8d4-483a-808e-7dd3e8564ec1" />
