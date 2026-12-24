@@ -1,7 +1,7 @@
 # ELD Checker
 
 <!-- weekly-live-check -->
-**Last checked:** 2026-12-24 14:57:27 UTC — Verified both live FMCSA lists (808 registered rows; 515 revoked rows). [Latest report](results/latest.json). [Actions run](https://github.com/dondavidlawrence/eld-checker/actions/runs/51609545767).
+**Last checked:** 2026-12-24 18:57:07 UTC — Verified both live FMCSA lists (808 registered rows; 515 revoked rows). [Latest report](results/latest.json). [Actions run](https://github.com/dondavidlawrence/eld-checker/actions/runs/51648234518).
 <!-- /weekly-live-check -->
 
 The daily GitHub Actions health check reads both official FMCSA lists and runs a sample device lookup. It also publishes a [machine-readable data export](results/eld-list.json) for the portfolio lookup. This is a dated copy, not an on-demand live check or a certification. If either list cannot be verified, both the latest report and dataset are replaced with "Couldn't verify" and no device rows. The browser refuses data older than 36 hours and never falls back to the practice sample. Revocation-notice deadlines in the CLI still depend on the bundled notices file.
