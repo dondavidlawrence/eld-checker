@@ -131,3 +131,7 @@ tests/          unit tests and HTML fixtures
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+### Project attribution and permissions
+
+Project by Donald Lawrence. The [MIT license](LICENSE) remains unchanged, including its permissions to use, modify, redistribute and sell copies subject to the license notice requirement. Third-party data and materials have their own terms. The separate portfolio site and its branding are not automatically covered by this repository's license. See [portfolio ownership and permissions](https://donalddlawrence.com/permissions.html).
