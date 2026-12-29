@@ -1,7 +1,7 @@
 {
-  "attempted_at": "2026-12-28T22:43:31+00:00",
+  "attempted_at": "2026-12-29T20:10:14+00:00",
   "status": "Verified",
-  "data_checked_at": "2026-12-28T22:43:31+00:00",
+  "data_checked_at": "2026-12-29T20:10:14+00:00",
   "counts": {
     "registered": 808,
     "revoked": 515
@@ -13,5 +13,5 @@
   },
   "note": "This is a point-in-time check, not a compliance certification.",
   "source": "https://eld.fmcsa.dot.gov/List",
-  "run_url": "https://github.com/dondavidlawrence/eld-checker/actions/runs/52401548959"
+  "run_url": "https://github.com/dondavidlawrence/eld-checker/actions/runs/52603902985"
 }
